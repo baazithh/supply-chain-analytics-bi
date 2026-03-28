@@ -1,0 +1,41 @@
+{
+    "name": "Global Logistics Dark Mode",
+    "dataColors": ["#00E5FF", "#BF5AF2", "#00ADCC", "#8C41B1", "#08B4E6", "#732599"],
+    "background": "#1A1C1E",
+    "foreground": "#E1E1E1",
+    "tableAccent": "#00E5FF",
+    "visualStyles": {
+        "*": {
+            "*": {
+                "background": [{
+                    "show": true,
+                    "color": { "solid": { "color": "#1A1C1E" } },
+                    "transparency": 0
+                }],
+                "title": [{
+                    "show": true,
+                    "fontColor": { "solid": { "color": "#E1E1E1" } }
+                }],
+                "visualHeader": [{
+                    "foreground": { "solid": { "color": "#E1E1E1" } },
+                    "background": { "solid": { "color": "#1A1C1E" } }
+                }],
+                "outspacePane": [{
+                    "backgroundColor": { "solid": { "color": "#1A1C1E" } },
+                    "foregroundColor": { "solid": { "color": "#E1E1E1" } }
+                }]
+            }
+        },
+        "page": {
+            "*": {
+                "background": [{
+                    "color": { "solid": { "color": "#1A1C1E" } },
+                    "transparency": 0
+                }],
+                "outspace": [{
+                    "color": { "solid": { "color": "#1A1C1E" } }
+                }]
+            }
+        }
+    }
+}
